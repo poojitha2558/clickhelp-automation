@@ -28,4 +28,5 @@ async function test() {
   }
 }
 
-test();
+test();//replace with your own code to create a topic using the ClickHelp API. The above code is just an example of how to authenticate and make a GET request to retrieve projects. You can modify it to make a POST request to create a topic.
+//just for testing
