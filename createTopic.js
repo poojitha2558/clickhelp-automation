@@ -26,12 +26,12 @@ async function createTopic() {
       `pr-${Date.now()}`;
 
     const response = await axios.post(
-      "https://poojithadigital25.try.clickhelp.co/api/v1/projects/project-sample-project/articles",
+      "https://poojithameinfinity.try.clickhelp.co/api/v1/projects",
       {
         id: topicId,
 
         tocNodeId:
-          "c6d575f9-f0d8-4ab3-ae05-d8592eb1f50d",
+          "68a599dc-8f1c-4199-b48b-84a02f4997df",
 
         projectId:
           "project-sample-project",
@@ -84,4 +84,4 @@ async function createTopic() {
   }
 }
 
-createTopic();//runnnnnnnn
+createTopic();
