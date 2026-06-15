@@ -9,55 +9,9 @@ async function test() {
       `${username}:${apiKey}`
     ).toString("base64");
 
-<<<<<<< Updated upstream
-    const prTitle =
-      process.env.PR_TITLE || "Test PR";
-
-    const prAuthor =
-      process.env.PR_AUTHOR || "Unknown";
-
-    const prUrl =
-      process.env.PR_URL || "No URL";
-
-    // Unique topic id
-    const topicId =
-      `pr-${Date.now()}`;
-
-    const response = await axios.post(
-      "https://poojithadigital25.try.clickhelp.co/api/v1/projects/project-sample-project/articles",
-      {
-        id: topicId,
-
-        tocNodeId:
-          "c6d575f9-f0d8-4ab3-ae05-d8592eb1f50d",
-
-        projectId:
-          "project-sample-project",
-
-        title: `PR: ${prTitle}`,
-
-        body: `
-          <h1>Pull Request Created</h1>
-
-          <p>
-            <strong>Author:</strong>
-            ${prAuthor}
-          </p>
-
-          <p>
-            <strong>PR Link:</strong>
-            <a href="${prUrl}">
-              ${prUrl}
-            </a>
-          </p>
-        `,
-      },
-      {
-=======
     const response = await axios.get(
       "https://poojithameinfinity.try.clickhelp.co/api/v1/projects",
       {
->>>>>>> Stashed changes
         headers: {
           Authorization: `Basic ${authToken}`
         }
