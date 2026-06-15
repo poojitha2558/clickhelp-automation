@@ -1,17 +1,15 @@
 const axios = require("axios");
 
-async function createTopic() {
+async function test() {
   try {
-    const username =
-      process.env.CLICKHELP_USERNAME;
-
-    const apiKey =
-      process.env.CLICKHELP_API_KEY;
+    const username = process.env.CLICKHELP_USERNAME;
+    const apiKey = process.env.CLICKHELP_API_KEY;
 
     const authToken = Buffer.from(
       `${username}:${apiKey}`
     ).toString("base64");
 
+<<<<<<< Updated upstream
     const prTitle =
       process.env.PR_TITLE || "Test PR";
 
@@ -55,33 +53,25 @@ async function createTopic() {
         `,
       },
       {
+=======
+    const response = await axios.get(
+      "https://poojithameinfinity.try.clickhelp.co/api/v1/projects",
+      {
+>>>>>>> Stashed changes
         headers: {
-          Authorization:
-            `Basic ${authToken}`,
-          "Content-Type":
-            "application/json",
-        },
+          Authorization: `Basic ${authToken}`
+        }
       }
     );
 
     console.log(
-      "TOPIC CREATED SUCCESSFULLY"
+      JSON.stringify(response.data, null, 2)
     );
-
-    console.log(response.data);
-
   } catch (error) {
     console.error(
-      "ERROR:",
-      JSON.stringify(
-        error.response?.data,
-        null,
-        2
-      ) || error.message
+      error.response?.data || error.message
     );
-
-    process.exit(1);
   }
 }
 
-createTopic();
+test();
